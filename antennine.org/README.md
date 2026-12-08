@@ -35,8 +35,9 @@ add_list lime-node.prometheus.uci_set='prometheus-node-exporter-ucode.pushgatewa
 add_list lime-node.prometheus.uci_set='prometheus-node-exporter-ucode.pushgateway0.token=${pushgateway_token}'
 commit lime-node
 EOF
-```
 
 lime-config
 
 exit 1
+
+```
